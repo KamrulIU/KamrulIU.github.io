@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Md. Kamrul Hossain — Geography and Environment Researcher</title>
+<meta name="description" content="Geography and Environment researcher working on GIS, remote sensing, environmental monitoring and health risk assessment.">
+<style>
+:root{
+  --bg:#f2f5f7; --surface:#ffffff; --ink:#14202b; --muted:#566674;
+  --line:#d3dbe1; --accent:#0a6a86; --accent-soft:#dcedf2; --warn:#8a5a00; --warn-soft:#f6ead0; --ok:#1f6b45; --ok-soft:#e1f2e8;
+  --serif:"Times New Roman",Times,serif;
+  --sans:"Times New Roman",Times,serif;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0e151b; --surface:#151e26; --ink:#e5ecf1; --muted:#93a3b0;
+    --line:#26333d; --accent:#62c4de; --accent-soft:#16303a; --warn:#e7c06a; --warn-soft:#352b12; --ok:#8fd6ae; --ok-soft:#173326;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0e151b; --surface:#151e26; --ink:#e5ecf1; --muted:#93a3b0;
+  --line:#26333d; --accent:#62c4de; --accent-soft:#16303a; --warn:#e7c06a; --warn-soft:#352b12; --ok:#8fd6ae; --ok-soft:#173326;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:56px 24px 40px;display:grid;grid-template-columns:280px 1fr;gap:64px}
+aside{position:sticky;top:48px;align-self:start}
+.photo{width:176px;height:176px;border-radius:50%;object-fit:cover;object-position:center 12%;background:var(--accent-soft);border:1px solid var(--line);display:block}
+h1{font:600 clamp(2.3rem,4.6vw,3rem)/1.05 var(--serif);letter-spacing:-.02em;margin:24px 0 8px}
+.role{color:var(--muted);margin:0 0 20px;font-size:.95rem}
+.links{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px 16px}
+.links a{font-weight:500;text-decoration:none;border-bottom:1px solid var(--line)}
+.links a:hover{border-color:var(--accent)}
+nav{margin-top:32px;display:flex;flex-direction:column;gap:4px;border-left:2px solid var(--line)}
+nav a{color:var(--muted);text-decoration:none;padding:2px 14px;margin-left:-2px;border-left:2px solid transparent}
+nav a:hover,nav a.on{color:var(--ink);border-left-color:var(--accent)}
+.theme{margin-top:28px;background:none;border:1px solid var(--line);color:var(--muted);font:inherit;font-size:.85rem;padding:4px 12px;border-radius:999px;cursor:pointer}
+.theme:hover{color:var(--ink);border-color:var(--accent)}
+main section{padding-bottom:48px;scroll-margin-top:32px}
+h2{font:600 1.7rem/1.2 var(--serif);margin:0 0 16px}
+h3.sub{font:600 1.05rem/1.3 var(--serif);margin:28px 0 0;color:var(--muted)}
+p{margin:0 0 14px;max-width:68ch}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:20px 0 0}
+.tags li{background:var(--accent-soft);color:var(--accent);padding:3px 12px;border-radius:999px;font-size:.88rem;font-weight:500}
+.news{list-style:none;padding:0;margin:0}
+.news li{display:grid;grid-template-columns:130px 1fr;gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}
+.news time{color:var(--muted);font-size:.9rem}
+.pubs{list-style:none;padding:0;margin:0}
+.pub{padding:18px 0;border-bottom:1px solid var(--line)}
+.pub h4{font:600 1.08rem/1.4 var(--serif);margin:0 0 4px}
+.pub h4 a{color:var(--ink);text-decoration:none}
+.pub h4 a:hover{color:var(--accent);text-decoration:underline}
+.authors{font-size:.92rem;margin:0 0 2px}
+.venue{color:var(--muted);font-size:.88rem;margin:0}
+.badge{display:inline-block;font:500 .75rem/1 var(--sans);padding:3px 8px;border-radius:999px;background:var(--warn-soft);color:var(--warn);margin-left:8px;vertical-align:2px}
+.badge.ok{background:var(--ok-soft);color:var(--ok)}
+.edu{list-style:none;padding:0;margin:0}
+.edu li{padding:10px 0;border-bottom:1px solid var(--line)}
+.edu b{font-weight:600}
+.edu span{display:block;color:var(--muted);font-size:.92rem}
+
+.ai-intro{max-width:68ch}
+.figure-group{margin-top:30px}
+.figure-group h3{font:600 1.18rem/1.3 var(--serif);margin:0 0 12px}
+.figure-list{display:grid;grid-template-columns:1fr;gap:18px}
+.figure-card{margin:0;padding:12px;background:var(--surface);border:1px solid var(--line);border-radius:10px}
+.figure-card a{display:block;text-decoration:none}
+.figure-card img{display:block;width:100%;height:auto;max-height:520px;object-fit:contain;background:#fff}
+.figure-card figcaption{padding:10px 2px 0;color:var(--muted);font-size:.9rem;line-height:1.5}
+.figure-card figcaption strong{display:block;color:var(--ink);font-weight:600;margin-bottom:3px}
+.gallery-intro{max-width:68ch}
+.gallery-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:24px}
+.gallery-card{margin:0;padding:12px;background:var(--surface);border:1px solid var(--line);border-radius:10px;min-width:0}
+.gallery-card a{display:flex;align-items:center;justify-content:center;background:#f7f9fa;border-radius:6px;overflow:hidden}
+.gallery-card img{display:block;width:100%;height:320px;object-fit:contain}
+.gallery-card figcaption{padding:10px 2px 0;color:var(--muted);font-size:.9rem;line-height:1.5}
+.gallery-card figcaption strong{display:block;color:var(--ink);font-weight:600;margin-bottom:3px}
+.geo-gallery .gallery-card img{height:360px}
+.lab-gallery .gallery-card img{height:340px}
+.recent-gallery .gallery-card img{height:340px}
+.remote-gallery .gallery-card img{height:340px}
+footer{max-width:1080px;margin:0 auto;padding:24px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+@media (max-width:820px){
+  .wrap{grid-template-columns:1fr;gap:32px;padding-top:32px}
+  aside{position:static}
+  nav{flex-direction:row;flex-wrap:wrap;border-left:0;gap:6px 16px}
+  nav a{padding:0;margin:0;border:0}
+  .news li{grid-template-columns:1fr;gap:0}
+  .gallery-grid{grid-template-columns:1fr}
+  .gallery-card img{height:300px}
+  .geo-gallery .gallery-card img{height:300px}
+  .lab-gallery .gallery-card img{height:300px}
+  .recent-gallery .gallery-card img{height:300px}
+  .remote-gallery .gallery-card img{height:300px}
+}
+
+/* Use Times New Roman consistently for all website text. */
+html, body, body * { font-family: "Times New Roman", Times, serif !important; }
+body *::before, body *::after { font-family: "Times New Roman", Times, serif !important; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <aside>
+    <img class="photo" src="kamrul-hossain.webp" alt="Portrait of Md. Kamrul Hossain">
+    <h1>Md. Kamrul Hossain</h1>
+    <p class="role"> Environmental Monitoring and Modelling | Remote Sensing | GIS | Google Earth Engine | Climate Resilience</p>
+    <ul class="links">
+      <li><a href="mailto:mdkamrulhossain129@gmail.com">Email</a></li>
+      <li><a href="https://scholar.google.com/scholar?q=Md.+Kamrul+Hossain+Geography+Environment">Scholar</a></li>
+      <li><a href="https://github.com/KamrulIU">GitHub</a></li>
+    </ul>
+    <nav id="nav" aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#research">Research</a>
+      <a href="#news">News</a>
+      <a href="#publications">Publications</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#honors">Honors</a>
+      <a href="#current-research-project">Current Research Project</a>
+      <a href="#geospatial-analytics">Geospatial Analytics</a>
+      <a href="#remote-sensing-earth-observation">Remote Sensing &amp; Earth Observation</a>
+      <a href="#ai-modelling">AI &amp; Environmental Modelling</a>
+      <a href="#laboratory-research">Laboratory Research</a>
+      <a href="#conferences">Conferences &amp; Academic Engagement</a>
+    </nav>
+    <button class="theme" id="theme" type="button">Toggle theme</button>
+  </aside>
+
+  <main id="main">
+    <section id="about">
+      <h2>About</h2>
+      <p>I am a Geography and Environment researcher with a strong academic background and experience in interdisciplinary environmental research. My research focuses on Remote Sensing, GIS, Earth Observation, environmental monitoring, climate resilience, and spatial risk assessment. I have contributed to UGC- and NST-funded research projects and published research in Scopus-indexed journals. Currently, I serve as a Teaching Assistant at Universiti Pendidikan Sultan Idris (UPSI), Malaysia, supporting GIS and geospatial education. I am passionate about advancing geospatial science and innovative research to address environmental challenges and support sustainable development.</p>
+    </section>
+
+    <section id="research">
+      <h2>Research Interest</h2>
+      <ul class="tags">
+        <li>Environmental monitoring and risk assessment</li>
+        <li>Vegetation dynamics and ecosystem monitoring</li>
+        <li>Remote sensing, GIS and Earth observation</li>
+        <li>Coastal and inland environmental processes</li>
+        <li>Climate extremes and vulnerability</li>
+      </ul>
+    </section>
+
+    <section id="news">
+      <h2>Graduate Research</h2>
+      <ul class="news">
+        <li><time>June 2026</time><span>M.Sc. Thesis: Groundwater Contaminant Transport Modeling in Shallow Aquifers Across Heterogeneous Topographic and Land-Use Patterns in Bangladesh.</span></li>
+        <li><time>December 2024</time><span>B.Sc. Research Project: Geospatial Assessment of Soil Salinity Dynamics: Integrating Topographic and Vegetation Influences in the Coastal Region of Bangladesh.</span></li>
+      </ul>
+    </section>
+
+    <section id="publications">
+      <h2>Publications</h2>
+      <div id="pubs"></div>
+
+      <h3 class="sub">Book chapters</h3>
+      <ul class="pubs">
+        <li class="pub"><h4><a href="https://doi.org/10.1016/B978-0-443-30204-6.00007-3">Advancements in remote sensing and GIS for water resource management and SDG monitoring</a></h4><p class="authors">M. E. Huq, D. Lopez-Carr, A. Tariq, X. Wu, J. Wu, Y. Dong, … <b>M. K. Hossain</b></p><p class="venue">Utilizing Earth Observation Data in Reaching Sustainable Development Goals, pp. 189–218 · Elsevier · 2026</p></li>
+        <li class="pub"><h4>Geospatial assessment of iron and arsenic contamination in shallow groundwater and ANN-based child-specific safe water intake prediction in coastal aquifers of Bangladesh<span class="badge">In press</span></h4><p class="authors"><b>M. K. Hossain</b>, R. I. Zerin, M. A. Rahman, M. H. Mou, I. Ara, M. Haque, M. E. Huq, M. A. Kabir</p><p class="venue">Coastal and Marine Disaster in South Asia · Springer Nature · 2026</p></li>
+      </ul>
+
+      <h3 class="sub">Conference abstracts</h3>
+      <ul class="pubs">
+        <li class="pub"><h4>Spatial distribution and risk assessment of metal pollutants in the Buriganga River impacted by urban-industrial activities</h4><p class="authors"><b>Hossain, M. K.</b>, Islam, F., Anu, A., Jahan, M. S., Molla, M. O. F., Kabir, M. A., &amp; Islam, R.</p><p class="venue">International Conference on Environmental Science and Resource Management (ICESRM) · 2025</p></li>
+        <li class="pub"><h4>AirQ+ based health risk assessment of particulate matter pollution from rice mills in Bangladesh</h4><p class="authors">Zerin, R. I., <b>Hossain, M. K.</b>, Rashid, H., Ara, I., Kabir, M. A., &amp; Islam, R.</p><p class="venue">International Conference on Environmental Science and Resource Management (ICESRM) · 2025</p></li>
+        <li class="pub"><h4>Geospatial assessment of climate-driven soil salinity dynamics across diverse topographic features and vegetation influences in coastal Bangladesh</h4><p class="authors"><b>Hossain, M. K.</b>, Zerin, R. I., Islam, R., &amp; Kabir, M. A.</p><p class="venue">1st International Conference on Geosciences for Achieving Sustainable Development Goals (ICGSDG) · 2025</p></li>
+        <li class="pub"><h4>Index-based assessment of groundwater quality and suitability for irrigation across major agricultural regions of Bangladesh</h4><p class="authors">Zerin, R. I., Ara, I., Anjum, L., <b>Hossain, M. K.</b>, Mou, M. H., &amp; Javed, A.</p><p class="venue">1st International Conference on Geosciences for Achieving Sustainable Development Goals (ICGSDG) · 2025</p></li>
+        <li class="pub"><h4>Assessment of iron and arsenic in groundwater and associated health risks for schoolchildren in Mujibnagar, Bangladesh: Towards safe drinking water guidelines using ANN modeling</h4><p class="authors"><b>Hossain, M. K.</b>, Molla, M. O. F., Zerin, R. I., Jahan, M. S., Ara, I., Khatun, M. S., Islam, R., &amp; Kabir, M. A.</p><p class="venue">1st International Conference on Life and Earth Sciences for Sustainable Development (ICLESDS) · 2025</p></li>
+        <li class="pub"><h4>Seasonal patterns of atmospheric pollutants (PM2.5, PM10, SO₂, NO₂) and AirQ+ based long-term health risk modelling in Bangladesh</h4><p class="authors"><b>Hossain, M. K.</b>, Zerin, R. I., Ara, I., Javed, A., &amp; Kabir, M. A.</p><p class="venue">1st International Conference on Environmental Sustainability &amp; Greener Earth (ICESGE), University of Dhaka · 2025</p></li>
+        <li class="pub"><h4>Assessment of heavy metal contamination in the Turag River, Bangladesh: Exploring urban-industrial impacts, spatial patterns, and associated ecological and human health risks</h4><p class="authors">Islam, F., <b>Hossain, M. K.</b>, Anu, A., Jahan, M. S., Molla, M. O. F., Kabir, M. A., Ara, I., &amp; Islam, R.</p><p class="venue">1st International Conference on Environmental Sustainability &amp; Greener Earth (ICESGE), University of Dhaka · 2025</p></li>
+        <li class="pub"><h4>Anthropogenic drivers of heavy metal pollution in the Shitalakshya River: Distribution across environmental compartments and related ecological and human health risks</h4><p class="authors"><b>Hossain, M. K.</b>, Abedin Asha, S. M., Islam, F., Anu, M. A., Jahan, M. S., Zerin, R. I., Molla, M. O. F., Kabir, M. A., Ara, I., &amp; Islam, R.</p><p class="venue">2nd International Conference on Frontiers in Science: Innovation &amp; Technology for Greener Industry (2nd ICFS: ITGI)</p></li>
+      </ul>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <ul class="edu">
+        <li><b>Teaching Assistant</b><span>Department of Geography and Environment, Universiti Pendidikan Sultan Idris, Perak, Malaysia (remote) · Sep 2025 – present</span><span>Supporting undergraduate GIS and Programming in GIS courses with practical sessions, materials and mentoring in remote sensing and spatial analysis.</span></li>
+        <li><b>Research Assistant</b><span>Department of Applied Chemistry and Chemical Engineering, Islamic University, Kushtia · Jul 2024 – Jul 2025</span><span>Research design, field data collection, geospatial and statistical analysis, and manuscript preparation.</span></li>
+        <li><b>Research Assistant</b><span>Geospatial Analysis and Climate Modelling Laboratory · UGC-funded project · Jun 2024 – Jun 2026</span><span>GIS and remote sensing for urban heat islands, coastal multi-hazard vulnerability and long-term forest dynamics, using Google Earth Engine.</span></li>
+        <li><b>Research Assistant</b><span>Medical and Environmental Biotechnology Laboratory · UGC-NST funded project · Jul 2023 – Jun 2025</span><span>Soil quality assessment in coastal and inland regions, including soil microbial composition.</span></li>
+      </ul>
+    </section>
+
+    <section id="education">
+      <h2>Education and training</h2>
+      <ul class="edu">
+        <li><b>M.Sc. in Geography and Environment</b> (CGPA 3.95 / 4.00)<span>Islamic University, Kushtia · Feb 2025 – Aug 2026</span></li>
+        <li><b>B.Sc. in Geography and Environment</b> (CGPA 3.64 / 4.00)<span>Islamic University, Kushtia · Jan 2019 – Jan 2025</span></li>
+        <li><b>Training</b><span>Python and MATLAB for data analysis · ISO 14001:2015 Environmental Management Systems · ESRI-certified GIS and remote sensing · HEC-HMS hydrologic modeling (UNESCO)</span></li>
+      </ul>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="edu">
+        <li><b>Programming</b><span>Python (working knowledge), R (intermediate)</span></li>
+        <li><b>Statistics</b><span>MS Excel, SPSS, JMP, OriginPro, GraphPad Prism, PRIMER, NVivo</span></li>
+        <li><b>Geospatial</b><span>ArcGIS Pro, QGIS, Google Earth Engine, ENVI, ERDAS</span></li>
+        <li><b>Remote sensing</b><span>Supervised and unsupervised classification, spectral indices (NDVI, NDWI, NDBI, SAVI), change detection</span></li>
+        <li><b>Data collection</b><span>KoboToolbox, ODK, Google Forms, Microsoft Forms</span></li>
+      </ul>
+    </section>
+
+    <section id="honors">
+      <h2>Honors and community engagement</h2>
+      <ul class="edu">
+        <li><b>Honors and awards</b><span>Academic scholarships and awards for outstanding performance from government and non-government organizations, with recognition in GIS competitions, research presentations and academic activities.</span></li>
+        <li><b>Community engagement and volunteering</b><span>Active participation in national and international seminars and webinars, online and offline, on environmental sustainability, public health and climate resilience.</span></li>
+      </ul>
+    </section>
+
+    <section id="current-research-project">
+      <h2>Current Research Project</h2>
+      <h3 class="sub">Spatiotemporal Assessment of Water-Body Change and Environmental Patterns in DCC and RCC</h3>
+      <ul class="tags">
+        <li>Water-body dynamics</li>
+        <li>Climate variability</li>
+        <li>Remote-sensing indices</li>
+        <li>Principal component analysis</li>
+        <li>Pearson correlation</li>
+        <li>Population trends</li>
+      </ul>
+
+      <div class="figure-group">
+        <h3>Temporal Trends &amp; Climatic Variability</h3>
+        <div class="gallery-grid recent-gallery">
+          <figure class="gallery-card">
+            <a href="Recent%20Research%20Project/climatic-variability-rainfall-et-spei.webp" target="_blank" rel="noopener" aria-label="Open climatic variability figure at full size">
+              <img src="Recent%20Research%20Project/climatic-variability-rainfall-et-spei.webp" alt="Time series of rainfall, evapotranspiration and SPEI for DCC and RCC, with average reference lines." loading="lazy">
+            </a>
+            <figcaption><strong>Climatic variability: rainfall, ET and SPEI</strong>Compares annual rainfall, evapotranspiration (ET), and SPEI patterns for DCC and RCC, with the average values marked in the figure.</figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <a href="Recent%20Research%20Project/water-body-area-change-dcc-rcc.webp" target="_blank" rel="noopener" aria-label="Open water-body area change figure at full size">
+              <img src="Recent%20Research%20Project/water-body-area-change-dcc-rcc.webp" alt="Temporal decline in water-body area in DCC and RCC from 1995 to 2024, with temporal-stage ellipses and net-loss annotations." loading="lazy">
+            </a>
+            <figcaption><strong>Temporal change in water-body area</strong>Shows the decline in water-body area in DCC and RCC. The figure reports net losses of 42.84 km² (78.8%) for DCC and 56.49 km² (74.6%) for RCC.</figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <a href="Recent%20Research%20Project/population-growth-dcc-rpcc.webp" target="_blank" rel="noopener" aria-label="Open population growth figure at full size">
+              <img src="Recent%20Research%20Project/population-growth-dcc-rpcc.webp" alt="Absolute population and baseline-normalized population growth for DCC and RpCC from 1991 to 2022." loading="lazy">
+            </a>
+            <figcaption><strong>Population growth comparison</strong>Compares absolute population and baseline-normalized growth for DCC and RpCC across the census years shown (1991–2022).</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="figure-group">
+        <h3>Remote-Sensing Indices &amp; Multivariate Analysis</h3>
+        <div class="gallery-grid recent-gallery">
+          <figure class="gallery-card">
+            <a href="Recent%20Research%20Project/temporal-dynamics-remote-sensing-indices.webp" target="_blank" rel="noopener" aria-label="Open temporal dynamics of remote-sensing indices figure at full size">
+              <img src="Recent%20Research%20Project/temporal-dynamics-remote-sensing-indices.webp" alt="Six-panel comparison of NDVI, MNDWI, NDBI, LST, EVI and LSWI temporal patterns for DCC and RCC." loading="lazy">
+            </a>
+            <figcaption><strong>Temporal dynamics of remote-sensing indices</strong>Compares NDVI, MNDWI, NDBI, land-surface temperature (LST), EVI, and LSWI across DCC and RCC.</figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <a href="Recent%20Research%20Project/pca-environmental-variables.webp" target="_blank" rel="noopener" aria-label="Open PCA biplot at full size">
+              <img src="Recent%20Research%20Project/pca-environmental-variables.webp" alt="PCA biplot showing DCC and RCC observations, confidence ellipses and environmental-variable loadings." loading="lazy">
+            </a>
+            <figcaption><strong>Principal component analysis (PCA)</strong>Biplot showing the DCC and RCC observation groups and loadings of climatic, environmental, and remote-sensing variables. PC1 and PC2 explain 40.4% and 18.5% of the variance, respectively.</figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <a href="Recent%20Research%20Project/pearson-correlation-matrices.webp" target="_blank" rel="noopener" aria-label="Open Pearson correlation matrices at full size">
+              <img src="Recent%20Research%20Project/pearson-correlation-matrices.webp" alt="Two Pearson correlation matrices for DCC and RCC, showing relationships among remote-sensing indices, climatic variables and environmental factors." loading="lazy">
+            </a>
+            <figcaption><strong>Pearson correlation analysis</strong>Displays pairwise correlations among vegetation and water indices, built-up index, elevation, LST, rainfall, ET, SPEI, humidity, and wind for DCC and RCC.</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="figure-group">
+        <h3>Spatial Patterns of Water-Related Indices</h3>
+        <div class="gallery-grid recent-gallery">
+          <figure class="gallery-card">
+            <a href="Recent%20Research%20Project/lswi-map-series.webp" target="_blank" rel="noopener" aria-label="Open LSWI map series at full size">
+              <img src="Recent%20Research%20Project/lswi-map-series.webp" alt="Multi-year LSWI map panels for DCC and RpCC, showing selected years from 1995 to 2024." loading="lazy">
+            </a>
+            <figcaption><strong>Land Surface Water Index (LSWI) map series</strong>Visualises the spatial patterns shown for DCC and RpCC across the selected years from 1995 to 2024.</figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <a href="Recent%20Research%20Project/mndwi-map-series.webp" target="_blank" rel="noopener" aria-label="Open MNDWI map series at full size">
+              <img src="Recent%20Research%20Project/mndwi-map-series.webp" alt="Multi-year MNDWI map panels for DCC and RpCC, showing selected years from 1995 to 2024." loading="lazy">
+            </a>
+            <figcaption><strong>Modified Normalized Difference Water Index (MNDWI) map series</strong>Shows the mapped MNDWI patterns for DCC and RpCC at the selected time points.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="geospatial-analytics">
+      <h2>Geospatial Analytics</h2>
+
+      <div class="figure-group">
+        <h3>Service Coverage &amp; Facility Accessibility</h3>
+        <div class="gallery-grid geo-gallery">
+          <figure class="gallery-card">
+            <a href="Geospatial%20Analytics/bmd-service-coverage-assessment.jpg" target="_blank" rel="noopener" aria-label="Open Service Coverage Assessment of Bangladesh Meteorological Department (BMD) map at full size">
+              <img src="Geospatial%20Analytics/bmd-service-coverage-assessment.jpg" alt="Map of Bangladesh showing BMD station locations and served, underserved, and overserved service areas, with roads and inland water." loading="lazy">
+            </a>
+            <figcaption><strong>Service Coverage Assessment of Bangladesh Meteorological Department (BMD)</strong>Identifies served, underserved and overserved areas in relation to BMD stations across Bangladesh.</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <a href="Geospatial%20Analytics/kushtia-sadar-fire-station-accessibility.jpg" target="_blank" rel="noopener" aria-label="Open Fire-Station Accessibility Analysis — Kushtia Sadar map at full size">
+              <img src="Geospatial%20Analytics/kushtia-sadar-fire-station-accessibility.jpg" alt="Kushtia Sadar map showing fire stations, a fire incident, and alternative closest-facility routes with distance and time values." loading="lazy">
+            </a>
+            <figcaption><strong>Fire-Station Accessibility Analysis — Kushtia Sadar</strong>Uses the Closest Facility tool to compare station-to-incident routes and the associated distances and travel times.</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <a href="Geospatial%20Analytics/san-diego-fire-station-accessibility.webp" target="_blank" rel="noopener" aria-label="Open Spatial Accessibility to the Nearest Fire Stations — San Diego map at full size">
+              <img src="Geospatial%20Analytics/san-diego-fire-station-accessibility.webp" alt="San Diego map showing fire station locations, an incident location, and the nearest station route." loading="lazy">
+            </a>
+            <figcaption><strong>Spatial Accessibility to the Nearest Fire Stations — San Diego</strong>Maps the nearest fire-station connection to a fire incident and reports the mapped route distance and time.</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <a href="Geospatial%20Analytics/coastal-bangladesh-healthcare-facility-coverage.jpg" target="_blank" rel="noopener" aria-label="Open Healthcare Facility Coverage in Coastal Bangladesh map at full size">
+              <img src="Geospatial%20Analytics/coastal-bangladesh-healthcare-facility-coverage.jpg" alt="Map of coastal Bangladesh showing existing and proposed hospitals and overserved, served, and unserved coverage categories." loading="lazy">
+            </a>
+            <figcaption><strong>Healthcare Facility Coverage in Coastal Bangladesh</strong>Visualises existing and proposed hospital locations and their service-coverage categories across the coastal region.</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <a href="Geospatial%20Analytics/san-diego-water-supply-service-areas.webp" target="_blank" rel="noopener" aria-label="Open Service-Area Coverage of Water-Supply Stations — San Diego map at full size">
+              <img src="Geospatial%20Analytics/san-diego-water-supply-service-areas.webp" alt="San Diego street network with water-supply stations and service areas at 1,000, 2,000, 3,000 and 4,000 metres." loading="lazy">
+            </a>
+            <figcaption><strong>Service-Area Coverage of Water-Supply Stations — San Diego</strong>Displays distance-based service areas around water-supply stations against the surrounding street network.</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="figure-group">
+        <h3>Spatial Statistics &amp; Environmental Patterns</h3>
+        <div class="gallery-grid geo-gallery">
+          <figure class="gallery-card">
+            <a href="Geospatial%20Analytics/global-morans-i-spatial-clustering.webp" target="_blank" rel="noopener" aria-label="Open Global Moran’s I: Spatial Autocorrelation and Clustering map at full size">
+              <img src="Geospatial%20Analytics/global-morans-i-spatial-clustering.webp" alt="Global Moran index significance distribution with dispersed, random, and clustered spatial pattern examples." loading="lazy">
+            </a>
+            <figcaption><strong>Global Moran’s I: Spatial Autocorrelation and Clustering</strong>Presents the Global Moran’s I statistic and significance test alongside examples of dispersed, random and clustered patterns.</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <a href="Geospatial%20Analytics/hot-spot-cold-spot-analysis.webp" target="_blank" rel="noopener" aria-label="Open Hot Spot and Cold Spot Analysis (Gi* Z-Scores) map at full size">
+              <img src="Geospatial%20Analytics/hot-spot-cold-spot-analysis.webp" alt="Paired maps showing statistically significant hot spots, cold spots, nonsignificant locations, and a Gi-score surface." loading="lazy">
+            </a>
+            <figcaption><strong>Hot Spot and Cold Spot Analysis (Gi* Z-Scores)</strong>Shows hot-spot and cold-spot classifications at different confidence levels together with the mapped Gi* z-score surface.</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <a href="Geospatial%20Analytics/soil-electrical-conductivity-and-salinity-patterns.webp" target="_blank" rel="noopener" aria-label="Open Spatial Patterns of Soil Electrical Conductivity and Salinity map at full size">
+              <img src="Geospatial%20Analytics/soil-electrical-conductivity-and-salinity-patterns.webp" alt="Two maps showing electrical conductivity classes and corresponding soil salinity classes across the study area." loading="lazy">
+            </a>
+            <figcaption><strong>Spatial Patterns of Soil Electrical Conductivity and Salinity</strong>Compares mapped electrical-conductivity ranges with non-saline to extremely saline soil classes.</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="figure-group">
+        <h3>Network Analysis &amp; Route Optimization</h3>
+        <div class="gallery-grid geo-gallery">
+          <figure class="gallery-card">
+            <a href="Geospatial%20Analytics/kushtia-fire-station-origin-destination-matrix.webp" target="_blank" rel="noopener" aria-label="Open Fire-Station Connectivity Using an Origin–Destination Cost Matrix map at full size">
+              <img src="Geospatial%20Analytics/kushtia-fire-station-origin-destination-matrix.webp" alt="Kushtia Sadar road network showing fire station locations and connecting origin-destination cost matrix lines." loading="lazy">
+            </a>
+            <figcaption><strong>Fire-Station Connectivity Using an Origin–Destination Cost Matrix</strong>Illustrates connectivity and movement relationships among fire stations using an origin–destination cost matrix.</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <a href="Geospatial%20Analytics/san-diego-shortest-and-quickest-route-mapping.jpg" target="_blank" rel="noopener" aria-label="Open Optimized Route Mapping: Shortest and Quickest Routes map at full size">
+              <img src="Geospatial%20Analytics/san-diego-shortest-and-quickest-route-mapping.jpg" alt="San Diego route comparison map showing the shortest route and quickest route between a warehouse and Stop A." loading="lazy">
+            </a>
+            <figcaption><strong>Optimized Route Mapping: Shortest and Quickest Routes</strong>Compares distance-based shortest routing with time-based quickest routing between the mapped warehouse and destination.</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <a href="Geospatial%20Analytics/san-diego-vehicle-routing-optimization.webp" target="_blank" rel="noopener" aria-label="Open Vehicle-Routing Optimization — San Diego map at full size">
+              <img src="Geospatial%20Analytics/san-diego-vehicle-routing-optimization.webp" alt="San Diego map showing depots, numbered order points, streets, and an optimized vehicle route." loading="lazy">
+            </a>
+            <figcaption><strong>Vehicle-Routing Optimization — San Diego</strong>Displays a multi-stop vehicle route connecting a depot with numbered order points across the street network.</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="figure-group">
+        <h3>Terrain &amp; Watershed Analysis</h3>
+        <div class="gallery-grid geo-gallery">
+          <figure class="gallery-card">
+            <a href="Geospatial%20Analytics/terrain-derivatives-elevation-slope-aspect-twi.webp" target="_blank" rel="noopener" aria-label="Open Terrain Derivatives: Elevation, Slope, Aspect and TWI map at full size">
+              <img src="Geospatial%20Analytics/terrain-derivatives-elevation-slope-aspect-twi.webp" alt="Four terrain maps showing elevation, slope, aspect, and topographic wetness index (TWI)." loading="lazy">
+            </a>
+            <figcaption><strong>Terrain Derivatives: Elevation, Slope, Aspect and TWI</strong>Combines four terrain-derived variables—elevation, slope, aspect and topographic wetness index—for topographic characterisation.</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <a href="Geospatial%20Analytics/khagrachari-watershed-stream-order-and-elevation.webp" target="_blank" rel="noopener" aria-label="Open Watershed and Stream-Order Analysis — Khagrachari District map at full size">
+              <img src="Geospatial%20Analytics/khagrachari-watershed-stream-order-and-elevation.webp" alt="Khagrachari District watershed map showing stream orders over an elevation classification." loading="lazy">
+            </a>
+            <figcaption><strong>Watershed and Stream-Order Analysis — Khagrachari District</strong>Maps the watershed drainage network by stream order over the elevation classes of Khagrachari District.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="remote-sensing-earth-observation">
+      <h2>Remote Sensing &amp; Earth Observation</h2>
+      <ul class="tags">
+        <li>Land-use / land-cover mapping</li>
+        <li>Change detection</li>
+        <li>NDVI and vegetation indices</li>
+        <li>NDWI and NDBI</li>
+        <li>Land-surface temperature</li>
+        <li>Terrain analysis</li>
+        <li>Environmental relationships</li>
+      </ul>
+
+      <div class="figure-group">
+        <h3>Land-cover Mapping &amp; Change Detection</h3>
+        <div class="gallery-grid remote-gallery">
+          <figure class="gallery-card">
+            <a href="Remote%20Sensing%20%26%20Earth%20Observation/land-cover-classification-map.webp" target="_blank" rel="noopener" aria-label="Open Land-cover classification map at full size">
+              <img src="Remote%20Sensing%20%26%20Earth%20Observation/land-cover-classification-map.webp" alt="Land-cover classification map showing agricultural land, water body, vegetation, char land, and fallow land." loading="lazy">
+            </a>
+            <figcaption><strong>Land-cover classification map</strong>Maps five classes shown in the legend: agricultural land, water body, vegetation, char land, and fallow land.</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <a href="Remote%20Sensing%20%26%20Earth%20Observation/multitemporal-land-cover-classification-1987-2018.webp" target="_blank" rel="noopener" aria-label="Open Multitemporal land-cover classification (1987–2018) at full size">
+              <img src="Remote%20Sensing%20%26%20Earth%20Observation/multitemporal-land-cover-classification-1987-2018.webp" alt="Eight-panel land-cover classification map series for 1987, 1989, 1997, 1999, 2006, 2008, 2016, and 2018." loading="lazy">
+            </a>
+            <figcaption><strong>Multitemporal land-cover classification (1987–2018)</strong>Eight classified map panels for 1987, 1989, 1997, 1999, 2006, 2008, 2016, and 2018.</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <a href="Remote%20Sensing%20%26%20Earth%20Observation/land-cover-change-detection-1987-2018.webp" target="_blank" rel="noopener" aria-label="Open Land-cover change detection (1987–2018) at full size">
+              <img src="Remote%20Sensing%20%26%20Earth%20Observation/land-cover-change-detection-1987-2018.webp" alt="Land-cover change-detection figure comparing 1987 and 2018 maps with a detailed transition map." loading="lazy">
+            </a>
+            <figcaption><strong>Land-cover change detection (1987–2018)</strong>Compares the 1987 and 2018 land-cover maps with a spatial transition map showing class-to-class changes over the period.</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <a href="Remote%20Sensing%20%26%20Earth%20Observation/lulc-gains-losses-1987-2018.webp" target="_blank" rel="noopener" aria-label="Open Land-cover gains and losses (1987–2018) at full size">
+              <img src="Remote%20Sensing%20%26%20Earth%20Observation/lulc-gains-losses-1987-2018.webp" alt="Horizontal bar charts showing gains and losses and net change in five land-cover classes between 1987 and 2018." loading="lazy">
+            </a>
+            <figcaption><strong>Land-cover gains and losses (1987–2018)</strong>Summarises mapped gains and losses for char land, fallow land, vegetation, water body, and agricultural land.</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <a href="Remote%20Sensing%20%26%20Earth%20Observation/class-wise-contributions-net-land-cover-change.webp" target="_blank" rel="noopener" aria-label="Open Class-wise contributions to net land-cover change at full size">
+              <img src="Remote%20Sensing%20%26%20Earth%20Observation/class-wise-contributions-net-land-cover-change.webp" alt="Five-panel bar-chart figure showing class-wise contributions to net changes in agricultural land, water body, vegetation, fallow land, and char land." loading="lazy">
+            </a>
+            <figcaption><strong>Class-wise contributions to net land-cover change</strong>Breaks down the contributions of the mapped classes to net change in agricultural land, water body, vegetation, fallow land, and char land.</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <a href="Remote%20Sensing%20%26%20Earth%20Observation/land-cover-classification-1995-2025.webp" target="_blank" rel="noopener" aria-label="Open Land-cover classification maps (1995–2025) at full size">
+              <img src="Remote%20Sensing%20%26%20Earth%20Observation/land-cover-classification-1995-2025.webp" alt="Four-panel land-cover classification map series for 1995, 2005, 2015, and 2025." loading="lazy">
+            </a>
+            <figcaption><strong>Land-cover classification maps (1995–2025)</strong>Four classified maps for 1995, 2005, 2015, and 2025, using vegetation, agricultural land, water body, built-up, and fallow land classes.</figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="figure-group">
+        <h3>Vegetation &amp; Land-surface Indices</h3>
+        <div class="gallery-grid remote-gallery">
+          <figure class="gallery-card">
+            <a href="Remote%20Sensing%20%26%20Earth%20Observation/ndvi-map-series-1987-2018.webp" target="_blank" rel="noopener" aria-label="Open NDVI map series (1987–2018) at full size">
+              <img src="Remote%20Sensing%20%26%20Earth%20Observation/ndvi-map-series-1987-2018.webp" alt="Eight grayscale NDVI map panels for selected years from 1987 to 2018." loading="lazy">
+            </a>
+            <figcaption><strong>NDVI map series (1987–2018)</strong>Grayscale NDVI map panels for selected years between 1987 and 2018, illustrating spatial variation in the index.</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <a href="Remote%20Sensing%20%26%20Earth%20Observation/ndvi-spatial-distribution-1995-2025.webp" target="_blank" rel="noopener" aria-label="Open NDVI spatial distribution (1995–2025) at full size">
+              <img src="Remote%20Sensing%20%26%20Earth%20Observation/ndvi-spatial-distribution-1995-2025.webp" alt="Four NDVI maps showing spatial distribution in 1995, 2005, 2015, and 2025." loading="lazy">
+            </a>
+            <figcaption><strong>NDVI spatial distribution (1995–2025)</strong>Maps the spatial distribution of NDVI for 1995, 2005, 2015, and 2025 across the mapped study area.</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <a href="Remote%20Sensing%20%26%20Earth%20Observation/temporal-trends-ndvi-ndwi-ndbi-lst-1995-2025.webp" target="_blank" rel="noopener" aria-label="Open Temporal trends of NDVI, NDWI, NDBI and LST (1995–2025) at full size">
+              <img src="Remote%20Sensing%20%26%20Earth%20Observation/temporal-trends-ndvi-ndwi-ndbi-lst-1995-2025.webp" alt="Four-panel temporal trend chart for NDVI, NDWI, NDBI, and land-surface temperature from 1995 to 2025." loading="lazy">
+            </a>
+            <figcaption><strong>Temporal trends of NDVI, NDWI, NDBI and LST (1995–2025)</strong>Plots temporal values and fitted trends for NDVI, NDWI, NDBI, and land-surface temperature (LST); the source figure notes 95% confidence intervals for the error bars.</figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="figure-group">
+        <h3>Environmental &amp; Terrain Relationships</h3>
+        <div class="gallery-grid remote-gallery">
+          <figure class="gallery-card">
+            <a href="Remote%20Sensing%20%26%20Earth%20Observation/vegetation-indices-vs-electrical-conductivity.webp" target="_blank" rel="noopener" aria-label="Open Vegetation indices in relation to electrical conductivity at full size">
+              <img src="Remote%20Sensing%20%26%20Earth%20Observation/vegetation-indices-vs-electrical-conductivity.webp" alt="Six scatterplots showing relationships between electrical conductivity and NDVI, CRSI, GDVI, GNDVI, NDI, and GARI." loading="lazy">
+            </a>
+            <figcaption><strong>Vegetation indices in relation to electrical conductivity</strong>Scatterplots relate electrical conductivity (EC) to NDVI, CRSI, GDVI, GNDVI, NDI, and GARI, with fitted lines and R² values shown in the panels.</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <a href="Remote%20Sensing%20%26%20Earth%20Observation/electrical-conductivity-moisture-ph-temperature-distributions.webp" target="_blank" rel="noopener" aria-label="Open Distribution of electrical conductivity and selected parameters at full size">
+              <img src="Remote%20Sensing%20%26%20Earth%20Observation/electrical-conductivity-moisture-ph-temperature-distributions.webp" alt="Four boxplots showing electrical conductivity, moisture percentage, pH, and temperature." loading="lazy">
+            </a>
+            <figcaption><strong>Distribution of electrical conductivity and selected parameters</strong>Boxplots summarise electrical conductivity, moisture, pH, and temperature, with mean, median, standard deviation, and minimum–maximum indicators as labelled.</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <a href="Remote%20Sensing%20%26%20Earth%20Observation/electrical-conductivity-elevation-relationships.webp" target="_blank" rel="noopener" aria-label="Open Electrical conductivity–elevation relationships at full size">
+              <img src="Remote%20Sensing%20%26%20Earth%20Observation/electrical-conductivity-elevation-relationships.webp" alt="Three scatterplots showing electrical conductivity versus elevation for overall data and two elevation subsets." loading="lazy">
+            </a>
+            <figcaption><strong>Electrical conductivity–elevation relationships</strong>Shows EC–elevation relationships for the overall observations and for the elevation subsets identified in the figure (≤15 m and &gt;15 m), with regression equations and R² values.</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <a href="Remote%20Sensing%20%26%20Earth%20Observation/electrical-conductivity-terrain-relationships.webp" target="_blank" rel="noopener" aria-label="Open Electrical conductivity and terrain attributes at full size">
+              <img src="Remote%20Sensing%20%26%20Earth%20Observation/electrical-conductivity-terrain-relationships.webp" alt="Three scatterplots showing electrical conductivity versus slope, aspect, and topographic wetness index." loading="lazy">
+            </a>
+            <figcaption><strong>Electrical conductivity and terrain attributes</strong>Explores relationships between EC and slope, aspect, and topographic wetness index (TWI), with fitted lines, equations, and R² values.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="ai-modelling">
+      <h2>AI &amp; Environmental Modelling</h2>
+
+      <div class="figure-group">
+        <h3>AI-Based Water-Quality Assessment and Model Interpretation</h3>
+        <div class="figure-list">
+          <figure class="figure-card">
+            <a href="AI%20%26%20Environmental%20Modelling/ann-model-validation.webp" target="_blank" rel="noopener" aria-label="Open ANN model validation figure at full size">
+              <img src="AI%20%26%20Environmental%20Modelling/ann-model-validation.webp" alt="Observed versus ANN-predicted values in two panels, with R-squared, RMSE, MAE and RMS statistics.">
+            </a>
+            <figcaption><strong>ANN model validation</strong>Observed-versus-predicted values for two model outputs, with the reported goodness-of-fit and error statistics.</figcaption>
+          </figure>
+
+          <figure class="figure-card">
+            <a href="AI%20%26%20Environmental%20Modelling/fe-as-model-decision-boundaries.jpg" target="_blank" rel="noopener" aria-label="Open model decision-boundary figure at full size">
+              <img src="AI%20%26%20Environmental%20Modelling/fe-as-model-decision-boundaries.jpg" alt="Two sets of model decision-boundary plots across alpha values from 0.10 to 10.00.">
+            </a>
+            <figcaption><strong>Model decision boundaries across regularization settings</strong>Decision-boundary patterns for two model panels across the displayed α values.</figcaption>
+          </figure>
+
+          <figure class="figure-card">
+            <a href="AI%20%26%20Environmental%20Modelling/ann-safe-water-consumption.webp" target="_blank" rel="noopener" aria-label="Open ANN safe water consumption figure at full size">
+              <img src="AI%20%26%20Environmental%20Modelling/ann-safe-water-consumption.webp" alt="Bar charts showing ANN-based safe water consumption estimates in litres per day across locations.">
+            </a>
+            <figcaption><strong>ANN-based safe water consumption estimates</strong>Location-wise estimates expressed in litres per day, with error bars as presented in the supplied figure.</figcaption>
+          </figure>
+
+          <figure class="figure-card">
+            <a href="AI%20%26%20Environmental%20Modelling/shap-fe-as-model-interpretation.webp" target="_blank" rel="noopener" aria-label="Open SHAP interpretation figure at full size">
+              <img src="AI%20%26%20Environmental%20Modelling/shap-fe-as-model-interpretation.webp" alt="SHAP summary plots for iron and arsenic concentration features at 90 percent and 10 percent sample sizes.">
+            </a>
+            <figcaption><strong>SHAP-based model interpretation for Fe and As</strong>Feature contributions to model output shown for the two displayed sample-size settings.</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="figure-group">
+        <h3>Groundwater Contaminant-Transport Modelling</h3>
+        <div class="figure-list">
+          <figure class="figure-card">
+            <a href="AI%20%26%20Environmental%20Modelling/fe-as-modflow-transport.webp" target="_blank" rel="noopener" aria-label="Open MODFLOW Fe and As transport maps at full size">
+              <img src="AI%20%26%20Environmental%20Modelling/fe-as-modflow-transport.webp" alt="MODFLOW-based spatial maps of iron and arsenic transport after 10 and 20 years.">
+            </a>
+            <figcaption><strong>MODFLOW simulation of Fe and As transport</strong>Modelled concentration distributions and affected areas for iron and arsenic after 10 and 20 years.</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="figure-group">
+        <h3>Air-Quality Monitoring and Atmospheric Dispersion</h3>
+        <div class="figure-list">
+          <figure class="figure-card">
+            <a href="AI%20%26%20Environmental%20Modelling/pm25-pm10-spatial-monitoring.jpg" target="_blank" rel="noopener" aria-label="Open PM2.5 and PM10 monitoring maps at full size">
+              <img src="AI%20%26%20Environmental%20Modelling/pm25-pm10-spatial-monitoring.jpg" alt="Spatial distribution maps of PM2.5 and PM10 concentrations along an industrial-area corridor.">
+            </a>
+            <figcaption><strong>Spatial monitoring of PM<sub>2.5</sub> and PM<sub>10</sub></strong>Mapped particulate-matter concentration patterns along the monitored industrial-area corridor.</figcaption>
+          </figure>
+
+          <figure class="figure-card">
+            <a href="AI%20%26%20Environmental%20Modelling/gaussian-dispersion-travel-distance.webp" target="_blank" rel="noopener" aria-label="Open Gaussian dispersion distance plot at full size">
+              <img src="AI%20%26%20Environmental%20Modelling/gaussian-dispersion-travel-distance.webp" alt="Estimated travelling distances of PM2.5 and PM10 across sampling points.">
+            </a>
+            <figcaption><strong>Gaussian dispersion modelling of particulate matter</strong>Estimated travelling distances of PM<sub>2.5</sub> and PM<sub>10</sub> across the sampling points.</figcaption>
+          </figure>
+
+          <figure class="figure-card">
+            <a href="AI%20%26%20Environmental%20Modelling/wind-speed-direction-wind-rose.webp" target="_blank" rel="noopener" aria-label="Open wind speed and direction wind-rose figure at full size">
+              <img src="AI%20%26%20Environmental%20Modelling/wind-speed-direction-wind-rose.webp" alt="Two wind-rose diagrams showing wind direction frequencies and wind-speed classes.">
+            </a>
+            <figcaption><strong>Wind speed and directional distribution</strong>Wind-rose diagrams summarising directional frequency and the wind-speed classes shown in the figure.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="laboratory-research">
+      <h2>Laboratory Research</h2>
+
+      <div class="figure-group">
+        <h3>Water Sample Handling &amp; Preparation</h3>
+        <div class="gallery-grid lab-gallery">
+          <figure class="gallery-card">
+            <a href="Laboratory%20Research/water-sample-handling.webp" target="_blank" rel="noopener" aria-label="Open water sample handling photograph at full size">
+              <img src="Laboratory%20Research/water-sample-handling.webp" alt="Researcher wearing laboratory protective equipment handling a water sample near sample containers." loading="lazy">
+            </a>
+            <figcaption><strong>Water sample handling</strong>Handling a collected water sample and preparing it for subsequent laboratory work.</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <a href="Laboratory%20Research/water-sample-preparation-01.webp" target="_blank" rel="noopener" aria-label="Open water sample preparation photograph one at full size">
+              <img src="Laboratory%20Research/water-sample-preparation-01.webp" alt="Researcher transferring liquid between laboratory containers while wearing gloves, goggles and a mask." loading="lazy">
+            </a>
+            <figcaption><strong>Sample preparation and transfer</strong>Transferring liquid samples between laboratory containers while following basic protective practices.</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <a href="Laboratory%20Research/water-sample-preparation-02.webp" target="_blank" rel="noopener" aria-label="Open water sample preparation photograph two at full size">
+              <img src="Laboratory%20Research/water-sample-preparation-02.webp" alt="Researcher working with water samples and laboratory glassware at a preparation bench." loading="lazy">
+            </a>
+            <figcaption><strong>Laboratory sample preparation</strong>Preparing water samples at the laboratory bench using glassware and sample containers.</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <a href="Laboratory%20Research/laboratory-sample-transfer.webp" target="_blank" rel="noopener" aria-label="Open laboratory sample transfer photograph at full size">
+              <img src="Laboratory%20Research/laboratory-sample-transfer.webp" alt="Researcher handling sample tubes and laboratory containers during sample preparation." loading="lazy">
+            </a>
+            <figcaption><strong>Sample transfer workflow</strong>Handling sample tubes and containers during laboratory preparation.</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <a href="Laboratory%20Research/sample-tube-preparation.webp" target="_blank" rel="noopener" aria-label="Open sample tube preparation photograph at full size">
+              <img src="Laboratory%20Research/sample-tube-preparation.webp" alt="Researcher arranging sample tubes in a rack beside prepared laboratory samples." loading="lazy">
+            </a>
+            <figcaption><strong>Sample tube preparation</strong>Organising sample tubes and containers as part of the laboratory preparation process.</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="figure-group">
+        <h3>Volumetric Preparation &amp; Liquid Transfer</h3>
+        <div class="gallery-grid lab-gallery">
+          <figure class="gallery-card">
+            <a href="Laboratory%20Research/volumetric-sample-preparation-01.webp" target="_blank" rel="noopener" aria-label="Open volumetric sample preparation photograph one at full size">
+              <img src="Laboratory%20Research/volumetric-sample-preparation-01.webp" alt="Researcher using a small laboratory transfer tool over a graduated beaker containing a liquid sample." loading="lazy">
+            </a>
+            <figcaption><strong>Volumetric sample preparation</strong>Working with a measured liquid sample in graduated laboratory glassware.</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <a href="Laboratory%20Research/volumetric-sample-preparation-02.webp" target="_blank" rel="noopener" aria-label="Open volumetric sample preparation photograph two at full size">
+              <img src="Laboratory%20Research/volumetric-sample-preparation-02.webp" alt="Researcher transferring liquid into a graduated beaker during laboratory preparation." loading="lazy">
+            </a>
+            <figcaption><strong>Liquid sample transfer</strong>Transferring liquid into a graduated beaker during sample preparation.</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="figure-group">
+        <h3>Collaborative Laboratory Work</h3>
+        <div class="gallery-grid lab-gallery">
+          <figure class="gallery-card">
+            <a href="Laboratory%20Research/collaborative-laboratory-work.webp" target="_blank" rel="noopener" aria-label="Open collaborative laboratory work photograph at full size">
+              <img src="Laboratory%20Research/collaborative-laboratory-work.webp" alt="Two researchers working together with laboratory glassware and sample containers." loading="lazy">
+            </a>
+            <figcaption><strong>Collaborative laboratory practice</strong>Working alongside a research colleague during laboratory preparation and measurement activities.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="conferences">
+      <h2>Conferences &amp; Academic Engagement</h2>
+      <div class="gallery-grid">
+        <figure class="gallery-card">
+          <a href="Conferences%20%26%20Academic%20Engagement/department-of-geography-academic-milestone.webp" target="_blank" rel="noopener" aria-label="Open Department of Geography academic milestone photo at full size">
+            <img src="Conferences%20%26%20Academic%20Engagement/department-of-geography-academic-milestone.webp" alt="Three people standing in front of the Department of Geography display at Islamic University, with academic documents." loading="lazy">
+          </a>
+          <figcaption><strong>Academic milestone at the Department of Geography</strong>With academic colleagues at the Department of Geography, Islamic University.</figcaption>
+        </figure>
+
+        <figure class="gallery-card">
+          <a href="Conferences%20%26%20Academic%20Engagement/2nd-icfsitgi-conference-participation.webp" target="_blank" rel="noopener" aria-label="Open 2nd ICFSITGI conference participation photo at full size">
+            <img src="Conferences%20%26%20Academic%20Engagement/2nd-icfsitgi-conference-participation.webp" alt="Conference participants in front of the 2nd International Conference on Frontiers in Science banner." loading="lazy">
+          </a>
+          <figcaption><strong>2nd International Conference on Frontiers in Science</strong>Conference participation at the 2nd International Conference on Frontiers in Science: Innovation &amp; Technology for Greener Industry (2nd ICFSITGI), January 2026, BUET.</figcaption>
+        </figure>
+
+        <figure class="gallery-card">
+          <a href="Conferences%20%26%20Academic%20Engagement/2nd-icfsitgi-poster-presentation.webp" target="_blank" rel="noopener" aria-label="Open research poster presentation photo at full size">
+            <img src="Conferences%20%26%20Academic%20Engagement/2nd-icfsitgi-poster-presentation.webp" alt="Researcher standing beside an academic research poster at a conference poster session." loading="lazy">
+          </a>
+          <figcaption><strong>Research poster presentation</strong>Presenting research at the 2nd International Conference on Frontiers in Science: Innovation &amp; Technology for Greener Industry (2nd ICFSITGI), BUET.</figcaption>
+        </figure>
+
+        <figure class="gallery-card">
+          <a href="Conferences%20%26%20Academic%20Engagement/icgsdg-conference-delegation.webp" target="_blank" rel="noopener" aria-label="Open ICGSDG conference delegation photo at full size">
+            <img src="Conferences%20%26%20Academic%20Engagement/icgsdg-conference-delegation.webp" alt="Conference delegation standing in front of the 1st International Conference on Geosciences for Achieving Sustainable Development Goals banner." loading="lazy">
+          </a>
+          <figcaption><strong>1st International Conference on Geosciences for Achieving SDGs</strong>Conference participation at ICGSDG, 14–15 November 2025, University of Rajshahi.</figcaption>
+        </figure>
+
+        <figure class="gallery-card">
+          <a href="Conferences%20%26%20Academic%20Engagement/icgsdg-certificate-presentation.webp" target="_blank" rel="noopener" aria-label="Open ICGSDG certificate presentation photo at full size">
+            <img src="Conferences%20%26%20Academic%20Engagement/icgsdg-certificate-presentation.webp" alt="A certificate being presented to a conference participant during an academic conference ceremony." loading="lazy">
+          </a>
+          <figcaption><strong>Certificate presentation</strong>Certificate presentation during the 1st International Conference on Geosciences for Achieving Sustainable Development Goals, November 2025.</figcaption>
+        </figure>
+
+        <figure class="gallery-card">
+          <a href="Conferences%20%26%20Academic%20Engagement/icgsdg-conference-participants.webp" target="_blank" rel="noopener" aria-label="Open ICGSDG conference group photo at full size">
+            <img src="Conferences%20%26%20Academic%20Engagement/icgsdg-conference-participants.webp" alt="Conference participants photographed together in front of the ICGSDG conference banner." loading="lazy">
+          </a>
+          <figcaption><strong>Academic networking and conference engagement</strong>Meeting fellow participants at the 1st International Conference on Geosciences for Achieving Sustainable Development Goals, November 2025.</figcaption>
+        </figure>
+
+        <figure class="gallery-card">
+          <a href="Conferences%20%26%20Academic%20Engagement/research-group-and-academic-advisor.webp" target="_blank" rel="noopener" aria-label="Open research group and academic advisor photo at full size">
+            <img src="Conferences%20%26%20Academic%20Engagement/research-group-and-academic-advisor.webp" alt="Research group members and academic advisor standing together in front of the Department of Geography display." loading="lazy">
+          </a>
+          <figcaption><strong>Research group and academic advisor</strong>With research group members and academic advisor at the Department of Geography, Islamic University.</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+</div>
+<footer>© <span id="y"></span> Md. Kamrul Hossain. Layout inspired by <a href="https://amimulhasan.github.io/">amimulhasan.github.io</a>.</footer>
+
+<script>
+var G=[
+["Published",[
+["Geospatial analysis of soil salinity dynamics: Exploring topographic and vegetation influences in coastal Bangladesh","Hossain, M. K., Kabir, M. A., Molla, M. O. F., Hossain, M. A., Khatun, M. S., Lima, M. N. J., & Islam, R.","Geosystems and Geoenvironment · 2025","10.1016/j.geogeo.2025.100418"],
+["Global relevant concentration of emerging contaminants: species sensitivity distributions and ecological risks to aquatic organisms – a comprehensive data synthesis","Hossain, M. K., Anu, M. A., Islam, F., Molla, M. O. F., Jahan, S. A. A., & Islam, R.","Hygiene and Environmental Health Advances · 2025","10.1016/j.heha.2025.100141"],
+["Spatial distribution and AirQ+-based health risk analysis of particulate matter in Bangladesh’s industrial hubs","Hossain, M. K., Zerin, R. I., Rashid, H., Kakon, U. S. P., Trina, M. S. S., Eva, L. A., et al.","Water, Air, & Soil Pollution, 237, 660 · 2026","10.1007/s11270-026-09294-7"],
+["Integrated spatial analysis and Gaussian dispersion modelling of airborne particulate matter from rice processing mill hubs in rural Bangladesh and associated public health risks","Zerin, R. I., Hossain, M. K., Rashid, H., Tasnim, S., et al.","Environmental Science and Pollution Research · 2026","10.1007/s11356-026-38036-9"],
+["Groundwater quality assessment and health risk evaluation for schoolchildren in Mujibnagar, Bangladesh: Safe consumption guidelines using artificial neural network modeling","Molla, M. O. F., Kabir, M. A., Hossain, M. K., et al.","Environmental Geochemistry and Health · 2025","10.1007/s10653-025-02627-1"],
+["Spatial assessment of lead contamination, essential nutrient status, and ecological and human-health risks in agricultural soils surrounding a used lead-acid battery recycling site in Bangladesh","Razzak, M. A., Hossain, M. K., Zerin, R. I., et al.","Total Environmental Advances · 2026","10.1016/j.teadva.2026.200176"],
+["Comparative hydrogeochemical characterization and environmental controls on groundwater quality, irrigation suitability, and health risk across northern and coastal hydrological settings of Bangladesh","Ara, I., Zerin, R. I., Eva, L. A., Hossain, M. K., et al.","Cleaner Water, 5, 100194 · 2026","10.1016/j.clwat.2025.100194"],
+["Emerging insights into low-impact development (LID) strategy for urban flood resilience under climate change","Huq, M. E., López-Carr, D., Isa, N. K. M., et al., Hossain, M. K., et al.","Environmental Development, 58, 101430 · 2026","10.1016/j.envdev.2026.101430"],
+["Spatio-temporal assessment of environmental change in Kushtia, Bangladesh (1998–2023) using remote sensing-based environmental indices","Hossain, M. A., Islam, M. R., Yesmin, T., Sultana, R., Hossain, M. K., & Islam, R.","Environmental Challenges, 19, 101167 · 2025","10.1016/j.envc.2025.101167"],
+["Geostatistical modeling of soil physicochemical properties and environmental drivers in agro-industrial landuse systems in Bangladesh","Zerin, R. I., Ara, I., Ali, S., Hossain, M. K., et al.","Geomatica · 2025","10.1016/j.geomat.2025.100075"],
+["Heavy metal contamination in pangas catfish of farm ponds aquaculture in different locations in Bangladesh: A risk assessment study","Sachchu, M. M. H., Hasan, M., Hossain, M. K., et al.","Food Chemistry Advances · 2025","10.1016/j.focha.2025.101044"],
+["Physicochemical, heavy metal, and microbial risk assessment of harvested rainwater in coastal Koyra, Bangladesh","Anjum Eva, L., Ara, I., Rahman, M. A., et al., Hossain, M. K., & Kabir, M. A.","Journal of Water, Sanitation and Hygiene for Development · 2026","10.2166/washdev.2026.208"]
+],""],
+["Accepted",[
+["Integrated assessment of trace element contamination in industrialized river ecosystems of Bangladesh: Bioaccumulation, ecological risk, human health risk, and fish consumption thresholds","Islam, F., Islam, R., Hossain, M. K., et al.","Environmental Science and Pollution Research","" ]
+],"Accepted"],
+["Under review",[
+["Terrain-controlled distribution of groundwater iron and arsenic and ANN-based prediction of safe drinking water consumption limits in Jaypurhat Sadar Upazila, Bangladesh","Hossain, M. K., Zerin, R. I., Rahman, M. A., Liu, W., et al.","Discover Geoscience","" ],
+["Multi-compartment trace metal contamination in the Buriganga River, Bangladesh: Environmental partitioning, bioaccumulation patterns, and implications for human exposure","Hossain, M. K., Islam, R., Asha, S. M. A. A., et al.","Archives of Environmental Contamination and Toxicology","" ],
+["Geospatially integrated PVI–SVI approach for multi-hazard vulnerability assessment in the exposed coastal regions of Bangladesh using the Gornitz CVI technique","Khatun, M. S., Hossain, M. K., Kabir, M. A., et al.","Arabian Journal of Geosciences","" ],
+["Seasonal dynamics of ambient air pollution, meteorological drivers, and attributable health burden: A long-term assessment in industrialized south-central Bangladesh","Hossain, M. K., Zerin, R. I., Raju, M. I. H., et al.","Science of the Total Environment","" ],
+["Comparative assessment of groundwater quality, irrigation suitability, and human health risks in industrial coastal and non-industrial inland regions of Bangladesh","Ara, I., Zerin, R. I., Eva, L. A., Hossain, M. K., et al.","H2Open Journal","" ]
+],"Under review"]
+];
+var h="";
+G.forEach(function(g){
+  h+='<h3 class="sub">'+g[0]+'</h3><ul class="pubs">';
+  g[1].forEach(function(p){
+    var t=p[3]?'<a href="https://doi.org/'+p[3]+'">'+p[0]+'</a>':p[0];
+    var b=g[2]?'<span class="badge'+(g[2]==="Accepted"?' ok':'')+'">'+g[2]+'</span>':'';
+    h+='<li class="pub"><h4>'+t+b+'</h4><p class="authors">'+p[1].replace(/Hossain, M\. K\./g,'<b>Hossain, M. K.</b>')+'</p><p class="venue">'+p[2]+'</p></li>';
+  });
+  h+='</ul>';
+});
+document.getElementById("pubs").innerHTML=h;
+
+var r=document.documentElement;
+try{var s=localStorage.getItem("theme");if(s)r.setAttribute("data-theme",s)}catch(e){}
+document.getElementById("theme").onclick=function(){
+  var d=r.getAttribute("data-theme");
+  if(!d)d=matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light";
+  d=d==="dark"?"light":"dark";
+  r.setAttribute("data-theme",d);
+  try{localStorage.setItem("theme",d)}catch(e){}
+};
+document.getElementById("y").textContent=new Date().getFullYear();
+
+var links=[].slice.call(document.querySelectorAll("#nav a"));
+var secs=links.map(function(a){return document.querySelector(a.getAttribute("href"))});
+function spy(){
+  var y=window.scrollY+120,cur=0;
+  secs.forEach(function(s,i){if(s.offsetTop<=y)cur=i});
+  links.forEach(function(a,i){a.classList.toggle("on",i===cur)});
+}
+addEventListener("scroll",spy,{passive:true});spy();
+</script>
+</body>
+</html>
